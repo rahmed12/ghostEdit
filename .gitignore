@@ -6,5 +6,5 @@ music/
 work/
 final/
 
-# Third-party transcript, kept local
-The_1_Claude_Video_Editing_Workflow_Just_Dropped*.txt
+# Third-party video transcripts, kept local
+docs/ref/videotranscripts/
