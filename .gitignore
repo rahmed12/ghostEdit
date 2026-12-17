@@ -1,0 +1,10 @@
+# Media: large, local-only
+raw/
+references/
+broll/
+music/
+work/
+final/
+
+# Third-party transcript, kept local
+The_1_Claude_Video_Editing_Workflow_Just_Dropped*.txt
